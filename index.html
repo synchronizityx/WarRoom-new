@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#071018" />
+    <title>WarRoom</title>
+    <meta property="og:title" content="WarRoom" />
+    <meta property="og:image" content="./og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/style.css">
+  </head>
+  <body>
+    <div id="shell">
+      <div id="tv">
+        <div id="app"></div>
+        <div id="cursor" aria-hidden="true"></div>
+      </div>
+      <div id="pad">
+        <!-- TODO(DELUXE-PASS-2): LIGHT MAP / DARK MAP / MARKET / INTEL surface from Bible 1.5 -->
+        <div class="pad-modes verbbar">
+          <button type="button" data-verb="attack" class="darkbtn">ATTACK</button>
+          <button type="button" data-verb="build">BUILD</button>
+          <button type="button" data-verb="deal" class="lightbtn">DEAL</button>
+          <button type="button" data-verb="covert">COVERT</button>
+        </div>
+        <div class="mini-wrap" id="miniWrap"></div>
+        <div id="padStand" class="pad-stand"></div>
+        <div id="padDeluxe"></div>
+        <div id="padCrisis"></div>
+        <div class="pad-actions" id="padActions"></div>
+        <div class="pad-slots" id="padSlots"></div>
+        <p class="pad-wait" id="padWait"></p>
+        <div class="pad-share" id="padShare"></div>
+        <div class="pad-keys">
+          <button type="button" id="keyEnd">PASS TURN</button>
+        </div>
+        <div class="pad-hint">Tap a country. Then ATTACK, BUILD, DEAL, or COVERT.</div>
+      </div>
+    </div>
+  </body>
+</html>
